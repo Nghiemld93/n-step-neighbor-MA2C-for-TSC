@@ -6,11 +6,11 @@ This model aim to redue waiting time, impove travel trime, average speed of vehi
 
 Begining setup:
 
-python >=3.7
-torch 
-pandas
-numpy
-traci
+python >=3.7;
+torch ;
+pandas;
+numpy;
+traci;
 
 Sumo == newest version
 
